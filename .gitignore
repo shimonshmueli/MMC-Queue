@@ -22,6 +22,9 @@
 
 # misc
 .idea/
+.vscode/
+.idx/
+.modified
 .DS_Store
 *.pem
 
